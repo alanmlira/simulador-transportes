@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O jogo e a rota — Rota Atlântica</title>
+<meta name="description" content="A viagem por fases e a rota Rodoviária de Santos → Terminal Tietê.">
+<link rel="icon" href="assets/marca.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html"><picture><source srcset="assets/logo-escuro.svg" media="(prefers-color-scheme: dark)"><img src="assets/logo.svg" alt="Rota Atlântica — início" width="246" height="40"></picture></a>
+<nav aria-label="Principal"><ul class="nav"><li><a href="index.html">Início</a></li><li><a href="rota.html" aria-current="page">O jogo e a rota</a></li><li><a href="onibus.html">Ônibus</a></li><li><a href="como-jogar.html">Como jogar</a></li><li><a href="roadmap.html">Roadmap</a></li><li><a href="creditos.html">Créditos</a></li></ul></nav>
+</div></header>
+<main id="conteudo">
+<h1>O jogo e a rota</h1>
+<p class="lead">Uma viagem é uma sequência de etapas. Cada uma tem um objetivo no topo da tela.</p>
+
+<ol class="percurso">
+<li><strong>Garagem</strong>Saia da baia e siga o pátio até a cancela. Se quiser, desça para fazer a vistoria e a lavagem.</li>
+<li><strong>Rodoviária de Santos</strong>Atraque na plataforma: pare na marca e abra a porta.</li>
+<li><strong>Embarque</strong>Abra o bagageiro e confira o bilhete de cada passageiro: linha, horário, plataforma, destino e poltrona. Aceite ou recuse.</li>
+<li><strong>Estrada</strong>Feche a porta e o bagageiro e siga pela rota real até São Paulo, subindo a serra.</li>
+<li><strong>Terminal Tietê</strong>Pare na marca de chegada e desembarque os passageiros.</li>
+</ol>
+
+<figure>
+<img src="img/play-boarding-queue.jpg" alt="Ônibus parado na plataforma da rodoviária, com a fila de passageiros ao lado" width="1280" height="720">
+<figcaption>Prévia de desenvolvimento: fila de embarque na plataforma. As pessoas ainda são formas provisórias.</figcaption>
+</figure>
+
+<h2>Modos de jogo</h2>
+<div class="tabela"><table>
+<thead><tr><th>Modo</th><th>O que é</th></tr></thead>
+<tbody>
+<tr><td>Viagem completa</td><td>Da Rodoviária de Santos ao Tietê: atracar, embarcar, conferir bilhetes, dirigir cerca de 70 km e chegar.</td></tr>
+<tr><td>Treino no terminal</td><td>Só a plataforma de Santos: atracar, embarcar, guardar bagagem e partir.</td></tr>
+<tr><td>Condução livre</td><td>Sem passageiros: dirija pela rota a partir do trecho que escolher.</td></tr>
+<tr><td>Teste do ônibus</td><td>O ônibus parado numa pista aberta, para olhar por fora e por dentro e abrir a porta e os bagageiros.</td></tr>
+</tbody></table></div>
+
+<h2>Cenários</h2>
+<p>Fim de tarde, noite e chuva. Hoje o cenário muda a luz, o céu e a névoa. Gotas e pista molhada <span class="rotulo plano">Planejado</span>.</p>
+
+<figure>
+<img src="img/trip-0.12km.jpg" alt="Ônibus saindo da área da rodoviária em Santos" width="1280" height="720">
+<figcaption>Prévia de desenvolvimento: início da viagem em Santos.</figcaption>
+</figure>
+</main>
+<hr class="ra-faixa">
+<footer class="rodape"><div class="rodape-in">
+<p>Rota Atlântica é um projeto pessoal em desenvolvimento, sem download público. Prévias de desenvolvimento; o visual final vem com a etapa de visual e desempenho.</p>
+<p>Mapa © colaboradores do OpenStreetMap (ODbL). Detalhes em <a href="creditos.html">Créditos e licenças</a>.</p>
+</div></footer>
+</body>
+</html>

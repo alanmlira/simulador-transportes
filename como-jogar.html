@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Como jogar — Rota Atlântica</title>
+<meta name="description" content="Manual: objetivo, viagem passo a passo, controles de teclado e DualSense, câmeras, menus e remapeamento.">
+<link rel="icon" href="assets/marca.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo"><div class="topo-in">
+<a class="logo" href="index.html"><picture><source srcset="assets/logo-escuro.svg" media="(prefers-color-scheme: dark)"><img src="assets/logo.svg" alt="Rota Atlântica — início" width="246" height="40"></picture></a>
+<nav aria-label="Principal"><ul class="nav"><li><a href="index.html">Início</a></li><li><a href="rota.html">O jogo e a rota</a></li><li><a href="onibus.html">Ônibus</a></li><li><a href="como-jogar.html" aria-current="page">Como jogar</a></li><li><a href="roadmap.html">Roadmap</a></li><li><a href="creditos.html">Créditos</a></li></ul></nav>
+</div></header>
+<main id="conteudo">
+<h1>Como jogar</h1>
+<p class="lead">Manual da versão de teste para desktop. O que ainda não existe no jogo está marcado como <span class="rotulo plano">Planejado</span>. O que ainda está em decisão está marcado como <span class="rotulo faixa">Proposto</span>.</p>
+
+<nav class="sumario" aria-label="Seções do manual"><ol>
+<li><a href="#objetivo">O objetivo</a></li>
+<li><a href="#inicio">A tela inicial</a></li>
+<li><a href="#viagem">A viagem, passo a passo</a></li>
+<li><a href="#controles">Controles</a></li>
+<li><a href="#cameras">Câmeras</a></li>
+<li><a href="#menus">Menus e pausa</a></li>
+<li><a href="#remapear">Remapear os controles</a></li>
+<li><a href="#dicas">Dicas</a></li>
+</ol></nav>
+
+<h2 id="objetivo">1. O objetivo</h2>
+<p>Você dirige um ônibus rodoviário. Tire o ônibus da garagem e atraque na <strong>Rodoviária de Santos</strong>. Embarque os passageiros conferindo cada bilhete. Depois siga pela rota real, subindo a serra, até o <strong>Terminal Tietê</strong>, em São Paulo: cerca de 70 km.</p>
+
+<h2 id="inicio">2. A tela inicial</h2>
+<figure>
+<img src="img/menu-intro-keyboard.jpg" alt="Tela inicial com os quatro modos, os dois ônibus e as opções de cenário e câmbio" width="1280" height="720">
+<figcaption>Tela inicial da versão de teste.</figcaption>
+</figure>
+<div class="tabela"><table>
+<thead><tr><th>Opção</th><th>Escolhas</th></tr></thead>
+<tbody>
+<tr><td>Modo</td><td>Viagem completa · Treino no terminal · Condução livre · Teste do ônibus</td></tr>
+<tr><td>Ônibus</td><td>Convencional 6x2 · Double Decker 6x2</td></tr>
+<tr><td>Cenário</td><td>Fim de tarde · Noite · Chuva. Hoje muda só a luz e a névoa; gotas e pista molhada <span class="rotulo plano">Planejado</span></td></tr>
+<tr><td>Câmbio</td><td>Automático · Manual</td></tr>
+</tbody></table></div>
+<p>Na mesma tela estão <strong>INICIAR</strong>, <strong>CONTROLES</strong> (ajuda) e <strong>REMAPEAR OS CONTROLES</strong>. O jogo guarda a última escolha. Prévia 3D do ônibus nesta tela <span class="rotulo plano">Planejado</span>.</p>
+
+<h2 id="viagem">3. A viagem, passo a passo</h2>
+
+<h3>Garagem (opcional)</h3>
+<ul>
+<li>Siga o pátio. A cancela abre sozinha na saída. Para abrir antes, aperte <kbd>L</kbd> ou R1.</li>
+<li>Se quiser, pare, abra a porta (<kbd>O</kbd>) e desça (<kbd>F</kbd>). Faça a <strong>vistoria</strong> na oficina e a <strong>lavagem</strong> no túnel: entre no círculo amarelo, aperte <kbd>T</kbd> ou L1 e fique dentro dele por 3 segundos.</li>
+<li>Volte ao ônibus com <kbd>F</kbd>, perto da porta. Na garagem, a porta fecha sozinha quando você sobe.</li>
+<li>A pé, você pode se afastar até 82 m do ônibus na garagem e até 30 m fora dela.</li>
+</ul>
+
+<h3>Atracar na plataforma</h3>
+<ul>
+<li>Siga até a Rodoviária de Santos. O objetivo é <strong>ATRACAR NA PLATAFORMA</strong>.</li>
+<li>Pare a até 10 m da marca e abra a porta. Aí começa o embarque.</li>
+</ul>
+
+<h3>Embarque</h3>
+<ol>
+<li>Com a porta aberta, abra o bagageiro (<kbd>B</kbd>). Sem o bagageiro aberto, a mala não é guardada e o passageiro não embarca.</li>
+<li>Os passageiros vêm um de cada vez. Confira o bilhete e aceite (<kbd>V</kbd>) ou recuse (<kbd>X</kbd>).</li>
+<li>Depois do aceite, o carregador guarda a mala e o passageiro embarca sozinho. Para adiantar, guarde a mala com <kbd>G</kbd> e embarque o passageiro com <kbd>Enter</kbd>.</li>
+<li>Recuse o bilhete se houver algum destes problemas: linha errada, horário errado, plataforma errada, destino não atendido, poltrona inexistente ou poltrona já ocupada. O jogo conta como erro aceitar um bilhete inválido ou recusar um válido.</li>
+<li>Quando todos forem atendidos, aparece <strong>EMBARQUE CONCLUÍDO</strong>. Feche a porta e o bagageiro. Sem os dois fechados, a partida não é liberada.</li>
+</ol>
+<p>Você também pode conferir os bilhetes a pé, perto da porta. Longe da porta, ou a mais de 10 m da marca, ninguém é atendido.</p>
+
+<h3>Na estrada</h3>
+<ul>
+<li>O objetivo <strong>EM VIAGEM</strong> mostra a próxima parada e a distância até ela.</li>
+<li>O painel mostra:
+<ul>
+<li>velocidade e marcha;</li>
+<li>minimapa com altitude e inclinação;</li>
+<li>estado da porta e do bagageiro;</li>
+<li>lotação;</li>
+<li>contador de batidas.</li>
+</ul></li>
+<li>A linha de hoje vai direto de Santos ao Tietê, sem paradas no meio.</li>
+</ul>
+
+<h3>Chegada</h3>
+<ul>
+<li>Pare a até 10 m da marca do Tietê (<strong>CHEGADA</strong>) e abra a porta. Se alguém tiver mala, abra também o bagageiro. Desembarque os passageiros com <kbd>H</kbd>.</li>
+<li>Se passar mais de 50 m da marca, volte até ela para desembarcar.</li>
+<li>Ainda não há tela de fim de viagem. Para jogar de novo, abra o menu e escolha <strong>VOLTAR AO INÍCIO</strong>.</li>
+</ul>
+
+<h2 id="controles">4. Controles</h2>
+<p>Os botões do controle seguem o DualSense. O jogo mostra as legendas do aparelho que você usou por último. O controle foi testado só em simulação; o teste com o DualSense físico ainda não foi feito.</p>
+
+<div class="tabela"><table>
+<caption>Ao volante</caption>
+<thead><tr><th>Ação</th><th>Teclado</th><th>DualSense</th></tr></thead>
+<tbody>
+<tr><td>Acelerar</td><td><kbd>W</kbd> ou <kbd>↑</kbd></td><td>R2</td></tr>
+<tr><td>Frear (parado, dá ré)</td><td><kbd>S</kbd> ou <kbd>↓</kbd></td><td>L2</td></tr>
+<tr><td>Esterçar</td><td><kbd>A</kbd> <kbd>D</kbd> ou <kbd>←</kbd> <kbd>→</kbd></td><td>analógico esquerdo</td></tr>
+<tr><td>Marcha para baixo / para cima (câmbio manual)</td><td><kbd>Q</kbd> / <kbd>E</kbd></td><td>L1 / R1</td></tr>
+<tr><td>Abrir ou fechar a porta (parado)</td><td><kbd>O</kbd></td><td>□</td></tr>
+<tr><td>Abrir ou fechar o bagageiro (parado)</td><td><kbd>B</kbd></td><td>△</td></tr>
+<tr><td>Descer do ônibus (com a porta aberta)</td><td><kbd>F</kbd></td><td>✕</td></tr>
+<tr><td>Abrir a cancela da garagem antes</td><td><kbd>L</kbd></td><td>R1 (com a cancela fechada)</td></tr>
+<tr><td>Aceitar o bilhete</td><td><kbd>V</kbd></td><td>D-pad ↑</td></tr>
+<tr><td>Recusar o bilhete</td><td><kbd>X</kbd></td><td>D-pad ↓</td></tr>
+<tr><td>Guardar a mala</td><td><kbd>G</kbd></td><td>D-pad →</td></tr>
+<tr><td>Embarcar o passageiro da vez</td><td><kbd>Enter</kbd></td><td>D-pad ←</td></tr>
+<tr><td>Desembarcar os passageiros (na chegada)</td><td><kbd>H</kbd></td><td>D-pad ←</td></tr>
+<tr><td>Trocar de câmera</td><td><kbd>C</kbd></td><td>◯</td></tr>
+<tr><td>Olhar em volta</td><td>arrastar o mouse</td><td>analógico direito</td></tr>
+<tr><td>Voltar a vista ao centro</td><td><kbd>R</kbd></td><td>R3</td></tr>
+<tr><td>Menu (pausa o jogo)</td><td><kbd>Esc</kbd></td><td>Options</td></tr>
+</tbody></table></div>
+<p>O D-pad só funciona no embarque e na chegada. L1 e R1, assim como <kbd>Q</kbd> e <kbd>E</kbd>, só trocam a marcha no câmbio manual.</p>
+
+<div class="tabela"><table>
+<caption>A pé</caption>
+<thead><tr><th>Ação</th><th>Teclado</th><th>DualSense</th></tr></thead>
+<tbody>
+<tr><td>Andar para a frente / para trás</td><td><kbd>W</kbd> / <kbd>S</kbd></td><td>R2 / L2</td></tr>
+<tr><td>Girar</td><td><kbd>A</kbd> <kbd>D</kbd></td><td>analógico esquerdo</td></tr>
+<tr><td>Correr (segurar)</td><td><kbd>Shift</kbd></td><td>L3</td></tr>
+<tr><td>Subir no ônibus (perto da porta)</td><td><kbd>F</kbd></td><td>✕</td></tr>
+<tr><td>Vistoria ou lavagem (no círculo, 3 s)</td><td><kbd>T</kbd></td><td>L1</td></tr>
+<tr><td>Conferir bilhetes (perto da porta)</td><td><kbd>V</kbd> <kbd>X</kbd> <kbd>G</kbd> <kbd>Enter</kbd></td><td>D-pad ↑ ↓ → ←</td></tr>
+<tr><td>Trocar de câmera</td><td><kbd>C</kbd></td><td>◯</td></tr>
+<tr><td>Olhar em volta / centralizar</td><td>mouse / <kbd>R</kbd></td><td>analógico direito / R3</td></tr>
+<tr><td>Menu</td><td><kbd>Esc</kbd></td><td>Options</td></tr>
+</tbody></table></div>
+
+<h3>Sentar e levantar <span class="rotulo plano">Planejado</span></h3>
+<p>Andar dentro do ônibus e sentar nos bancos ainda não existe. Proposta de controles, ainda sem aprovação:</p>
+<ul>
+<li><kbd>Z</kbd> ou △, a pé: sentar e levantar de um banco de passageiro <span class="rotulo faixa">Proposto</span></li>
+<li><kbd>F</kbd> ou ✕: sentar e sair do volante <span class="rotulo faixa">Proposto</span></li>
+</ul>
+<p>Já está decidido que o motorista só sai do volante com o ônibus parado.</p>
+
+<h3>Tela de toque <span class="rotulo plano">Planejado</span></h3>
+<p>O direcional e o botão CORRER na tela chegam com a versão para iPad.</p>
+
+<h2 id="cameras">5. Câmeras</h2>
+<p><kbd>C</kbd> ou ◯ troca a vista nesta ordem:</p>
+<ol>
+<li>perseguição (por fora);</li>
+<li>cabine do motorista;</li>
+<li>salão;</li>
+<li>andar superior (só no Double Decker).</li>
+</ol>
+<p>O campo de visão abre com a velocidade. Quando você troca de vista, o olhar volta ao centro.</p>
+
+<h2 id="menus">6. Menus e pausa</h2>
+<ul>
+<li><kbd>Esc</kbd> ou Options pausa o jogo e congela tudo: relógio, ônibus, tráfego e pessoas.</li>
+<li>Na pausa:
+<ul>
+<li>continuar;</li>
+<li>cenário;</li>
+<li>câmbio;</li>
+<li>remapear os controles;</li>
+<li>controles;</li>
+<li>voltar ao início.</li>
+</ul></li>
+<li>Para mover: setas ou <kbd>W</kbd> <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd>, ou D-pad e analógico esquerdo.</li>
+<li>Para escolher: <kbd>Enter</kbd>, <kbd>Espaço</kbd> ou ✕.</li>
+<li>Para voltar: <kbd>Backspace</kbd>, <kbd>Esc</kbd>, ◯ ou Options.</li>
+<li>← e → mudam o valor de uma opção. Clicar numa linha também a escolhe.</li>
+<li>A ajuda mostra os controles do aparelho em uso.</li>
+</ul>
+
+<h2 id="remapear">7. Remapear os controles</h2>
+<ul>
+<li>Abra <strong>REMAPEAR OS CONTROLES</strong> na tela inicial ou na pausa.</li>
+<li>Escolha o aparelho (teclado ou controle) e a linha. Depois aperte a nova tecla ou o novo botão. <kbd>Esc</kbd> ou Options cancela a espera.</li>
+<li>As linhas alteradas aparecem com ●.
+<ul>
+<li>← volta a linha ao padrão.</li>
+<li><strong>RESTAURAR O PADRÃO</strong> volta tudo no aparelho escolhido.</li>
+</ul></li>
+<li>Se a tecla já estiver em uso, o jogo diz em qual ação. <kbd>Enter</kbd> ou ✕ troca as duas; <kbd>Backspace</kbd> ou ◯ cancela.</li>
+<li>Se você der uma tecla nova para acelerar, frear, esterçar ou correr, ela substitui as duas teclas padrão.</li>
+<li>Estes controles não mudam:
+<ul>
+<li>a navegação dos menus;</li>
+<li><kbd>Esc</kbd> e Options;</li>
+<li>L3;</li>
+<li>o mouse;</li>
+<li>os gatilhos e os analógicos.</li>
+</ul></li>
+<li>As mudanças ficam salvas no computador.</li>
+</ul>
+
+<h2 id="dicas">8. Dicas</h2>
+<ul>
+<li>A porta e o bagageiro só abrem e fecham com o ônibus parado.</li>
+<li>Com a porta ou o bagageiro aberto, o ônibus não sai do lugar.</li>
+<li>No câmbio manual, na garagem com a cancela fechada, R1 abre a cancela em vez de subir a marcha.</li>
+<li>A vistoria e a lavagem são opcionais. A lavagem fica na boca sul do túnel.</li>
+<li>Recusar um bilhete errado também é acerto.</li>
+</ul>
+</main>
+<hr class="ra-faixa">
+<footer class="rodape"><div class="rodape-in">
+<p>Rota Atlântica é um projeto pessoal em desenvolvimento, sem download público. Prévias de desenvolvimento; o visual final vem com a etapa de visual e desempenho.</p>
+<p>Mapa © colaboradores do OpenStreetMap (ODbL). Detalhes em <a href="creditos.html">Créditos e licenças</a>.</p>
+</div></footer>
+</body>
+</html>
