@@ -3,26 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Os ônibus — Rota Atlântica</title>
+<title>Os ônibus — Mundo do Adam: Transportes</title>
 <meta name="description" content="Convencional 6x2 e Double Decker 6x2.">
-<link rel="icon" href="assets/marca.svg" type="image/svg+xml">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mundo do Adam: Transportes">
+<meta property="og:title" content="Os ônibus — Mundo do Adam: Transportes">
+<meta property="og:description" content="Convencional 6x2 e Double Decker 6x2.">
+<meta property="og:url" content="https://alanmlira.github.io/simulador-transportes/onibus.html">
+<meta property="og:image" content="https://alanmlira.github.io/simulador-transportes/assets/og-capa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="assets/tokens.css">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
-<header class="topo"><div class="topo-in">
-<a class="logo" href="index.html"><picture><source srcset="assets/logo-escuro.svg" media="(prefers-color-scheme: dark)"><img src="assets/logo.svg" alt="Rota Atlântica — início" width="246" height="40"></picture></a>
-<nav aria-label="Principal"><ul class="nav"><li><a href="index.html">Início</a></li><li><a href="rota.html">O jogo e a rota</a></li><li><a href="onibus.html" aria-current="page">Ônibus</a></li><li><a href="como-jogar.html">Como jogar</a></li><li><a href="roadmap.html">Roadmap</a></li><li><a href="creditos.html">Créditos</a></li></ul></nav>
-</div></header>
+<header class="topo">
+<a class="logo" href="index.html"><picture><source srcset="assets/logo-escuro.svg" media="(prefers-color-scheme: dark)"><img src="assets/logo.svg" alt="Mundo do Adam: Transportes — Melhor filho do mundo, by papai. Início"></picture></a>
+<nav aria-label="Principal"><ul class="nav"><li><a href="index.html">Início</a></li><li><a href="rota.html">Rota Atlântica</a></li><li><a href="onibus.html" aria-current="page">Ônibus</a></li><li><a href="como-jogar.html">Como jogar</a></li><li><a href="roadmap.html">Roadmap</a></li><li><a href="creditos.html">Créditos</a></li></ul></nav>
+</header>
 <main id="conteudo">
+<span class="kicker">Veículos</span>
 <h1>Os ônibus</h1>
-<p class="lead">Dois rodoviários de três eixos (6x2). Escolha na tela inicial.</p>
+<p class="lead">Dois rodoviários de três eixos (6x2) para a Rota Atlântica. Escolha na tela inicial.</p>
 
-<div class="grade">
+<div class="onibus">
 <article class="cartao">
-<figure><img src="img/coach-exterior-three.jpg" alt="Ônibus convencional visto de lado, em fundo neutro" width="1280" height="720"></figure>
-<h3><svg class="ic" aria-hidden="true"><use href="assets/icones.svg#i-onibus"></use></svg>Convencional 6x2</h3>
+<img src="img/onibus-convencional.jpg" alt="Ônibus convencional azul visto de frente e de lado, em fundo claro" width="1600" height="800" loading="lazy">
+<div class="corpo">
+<h3>Convencional 6x2</h3>
 <div class="tabela"><table><tbody>
 <tr><th scope="row">Lugares</th><td>44 (2+2)</td></tr>
 <tr><th scope="row">Comprimento</th><td>12,8 m</td></tr>
@@ -30,10 +44,12 @@
 <tr><th scope="row">Velocidade máxima</th><td>110 km/h</td></tr>
 <tr><th scope="row">Câmeras</th><td>perseguição, cabine do motorista, salão</td></tr>
 </tbody></table></div>
+</div>
 </article>
 <article class="cartao">
-<figure><img src="img/dd-exterior-three-open.jpg" alt="Ônibus de dois andares visto de lado, com os bagageiros abertos" width="1280" height="720"></figure>
-<h3><svg class="ic" aria-hidden="true"><use href="assets/icones.svg#i-onibus"></use></svg>Double Decker 6x2</h3>
+<img src="img/onibus-double-decker.jpg" alt="Ônibus de dois andares azul visto de frente e de lado, com os bagageiros abertos, em fundo claro" width="1600" height="800" loading="lazy">
+<div class="corpo">
+<h3>Double Decker 6x2</h3>
 <div class="tabela"><table><tbody>
 <tr><th scope="row">Lugares</th><td>66 (2+1 por andar)</td></tr>
 <tr><th scope="row">Comprimento</th><td>14,4 m hoje; vai para 14,0 m <span class="rotulo plano">Planejado</span></td></tr>
@@ -41,15 +57,22 @@
 <tr><th scope="row">Velocidade máxima</th><td>100 km/h</td></tr>
 <tr><th scope="row">Câmeras</th><td>as do convencional, mais o andar superior</td></tr>
 </tbody></table></div>
+</div>
 </article>
 </div>
 
-<p>Os dois modelos são originais do projeto, sem marca de fabricante. As imagens são prévias de desenvolvimento.</p>
+<p>Os dois modelos são originais do projeto, sem marca de fabricante. As imagens são prévias de desenvolvimento do modelo, fora do jogo.</p>
 <p>Andar pelo corredor, subir a escada do Double Decker e sentar nos bancos <span class="rotulo plano">Planejado</span>.</p>
+
+<h2>Depois dos ônibus</h2>
+<div class="grade">
+<article class="cartao soon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16v-3.2L5.2 9a2 2 0 0 1 1.7-1h8.4a2 2 0 0 1 1.5.7L20 12h.5A1.5 1.5 0 0 1 22 13.5V16"/><path d="M3 16h1.5M9.5 16h5M19.5 16H22"/><circle cx="7" cy="16.5" r="2"/><circle cx="17" cy="16.5" r="2"/></svg><h3>Carro de app e táxi</h3><span class="estado">Em breve</span></article>
+<article class="cartao soon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="14" rx="3.5"/><path d="M5 10h14"/><path d="M8.5 13.5h.01M15.5 13.5h.01"/><path d="M8 20.5l1.5-3.5M16 20.5L14.5 17M6 20.5h12"/></svg><h3>Trem</h3><span class="estado">Em breve</span></article>
+<article class="cartao soon"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.5c1 0 1.6 1 1.6 2.4v4.6l7.4 4.3v2l-7.4-2.2v4l2.2 1.7v1.6L12 20l-3.8.9v-1.6l2.2-1.7v-4L3 15.8v-2l7.4-4.3V4.9C10.4 3.5 11 2.5 12 2.5z"/></svg><h3>Avião</h3><span class="estado">Em breve</span></article>
+</div>
 </main>
-<hr class="ra-faixa">
 <footer class="rodape"><div class="rodape-in">
-<p>Rota Atlântica é um projeto pessoal em desenvolvimento, sem download público. Prévias de desenvolvimento; o visual final vem com a etapa de visual e desempenho.</p>
+<p>Mundo do Adam: Transportes é um projeto pessoal, de pai para filho, em desenvolvimento e sem download público. As imagens são prévias de desenvolvimento; o visual final ainda vai mudar.</p>
 <p>Mapa © colaboradores do OpenStreetMap (ODbL). Detalhes em <a href="creditos.html">Créditos e licenças</a>.</p>
 </div></footer>
 </body>

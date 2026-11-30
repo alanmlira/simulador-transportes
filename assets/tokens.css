@@ -1,150 +1,96 @@
-/* Rota Atlântica — tokens de design do site (claro e escuro).
-   Contrastes conferidos em IDENTIDADE.md (WCAG 2.x, luminância relativa sRGB). */
+/* Mundo do Adam: Transportes. Tokens do site (tema "maquete de mesa"), claro e escuro.
+   Os nomes são os mesmos do mockup da variação 1; o tema escuro redefine só as cores.
+   Contrastes conferidos em IDENTIDADE.md (WCAG 2.x). Escolha manual: <html data-tema="claro|escuro">;
+   sem o atributo, vale a preferência do sistema. Anel de foco: outline: 3px solid var(--ink). */
 
-@font-face {
-  font-family: "DejaVu Sans";
-  src: url("fontes/DejaVuSans.ttf") format("truetype");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "DejaVu Sans";
-  src: url("fontes/DejaVuSans-Bold.ttf") format("truetype");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
+@font-face { font-family: "Barlow"; src: url("fontes/Barlow-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("fontes/Barlow-SemiBold.ttf") format("truetype"); font-weight: 600; font-style: normal; font-display: swap; }
+@font-face { font-family: "Barlow"; src: url("fontes/Barlow-Bold.ttf") format("truetype"); font-weight: 700; font-style: normal; font-display: swap; }
 
 :root {
-  /* Paleta base (não use direto nos componentes; use os papéis abaixo) */
-  --ra-asfalto-900: #12171C;
-  --ra-asfalto-800: #1B2228;
-  --ra-asfalto-700: #28323B;
-  --ra-asfalto-500: #56636F;
-  --ra-asfalto-400: #7A8794;
-  --ra-neblina-50:  #F4F6F3;
-  --ra-neblina-100: #E6EBE7;
-  --ra-neblina-300: #B9C3C0;
-  --ra-branco:      #FFFFFF;
-  --ra-tinta:       #161C21;
-  --ra-tinta-2:     #46525C;
-  --ra-tinta-esc-2: #A9B4BC;
-  --ra-placa:       #0A6B3D; /* verde de placa indicativa */
-  --ra-placa-300:   #5FCB8E;
-  --ra-faixa:       #F5C400; /* amarelo de faixa de pista */
-  --ra-mar:         #1C5A8A; /* azul atlântico */
-  --ra-mar-300:     #7DB8E8;
-  --ra-poente:      #A8441A; /* laranja de fim de tarde */
-  --ra-poente-300:  #FF8A4C;
-
-  /* Tipografia */
-  --ra-fonte: "DejaVu Sans", "Verdana", "Segoe UI", system-ui, sans-serif;
-  --ra-fonte-mono: ui-monospace, "SFMono-Regular", "Menlo", "Consolas", monospace;
-  --ra-tam-xs: 0.8125rem;  /* 13px — só legendas; nunca corpo */
-  --ra-tam-sm: 0.9375rem;  /* 15px */
-  --ra-tam-md: 1.0625rem;  /* 17px — corpo */
-  --ra-tam-lg: 1.375rem;   /* 22px */
-  --ra-tam-xl: 1.875rem;   /* 30px */
-  --ra-tam-2xl: 2.625rem;  /* 42px — título da página inicial */
-  --ra-altura-linha: 1.6;
-  --ra-altura-titulo: 1.15;
-  --ra-peso-normal: 400;
-  --ra-peso-forte: 700;
-  --ra-espaco-letras-rotulo: 0.08em; /* rótulos em CAIXA ALTA, como placa */
-  --ra-largura-texto: 68ch;
-
-  /* Espaçamentos (base 4px) */
-  --ra-esp-1: 0.25rem;
-  --ra-esp-2: 0.5rem;
-  --ra-esp-3: 0.75rem;
-  --ra-esp-4: 1rem;
-  --ra-esp-5: 1.5rem;
-  --ra-esp-6: 2rem;
-  --ra-esp-7: 3rem;
-  --ra-esp-8: 4.5rem;
-
-  /* Raios */
-  --ra-raio-sm: 4px;
-  --ra-raio-md: 8px;   /* cartões, botões */
-  --ra-raio-lg: 12px;  /* o mesmo da marca */
-  --ra-raio-pilula: 999px;
-
-  /* Bordas e foco */
-  --ra-borda-fina: 1px;
-  --ra-borda-placa: 3px; /* filete branco das placas */
-  --ra-foco-largura: 3px;
-
-  /* Movimento */
-  --ra-duracao: 160ms;
-  --ra-curva: cubic-bezier(.2, .7, .2, 1);
-
-  /* ── Papéis: tema claro (padrão) ── */
   color-scheme: light dark;
-  --ra-fundo: var(--ra-neblina-50);
-  --ra-superficie: var(--ra-branco);
-  --ra-superficie-2: var(--ra-neblina-100);
-  --ra-texto: var(--ra-tinta);
-  --ra-texto-suave: var(--ra-tinta-2);
-  --ra-borda: var(--ra-neblina-300);     /* decorativa */
-  --ra-borda-forte: var(--ra-asfalto-500); /* campos e controles (≥ 3:1) */
-  --ra-link: var(--ra-mar);
-  --ra-acao: var(--ra-mar);
-  --ra-acao-texto: var(--ra-branco);
-  --ra-destaque: var(--ra-placa);
-  --ra-alerta: var(--ra-poente);
-  --ra-faixa-cor: var(--ra-faixa);        /* só decoração ou fundo de texto escuro */
-  --ra-foco: var(--ra-mar);
-  --ra-sombra-1: 0 1px 2px rgba(18, 23, 28, .08), 0 1px 1px rgba(18, 23, 28, .06);
-  --ra-sombra-2: 0 6px 18px rgba(18, 23, 28, .12), 0 2px 4px rgba(18, 23, 28, .08);
+  /* Fixos (iguais nos dois temas) */
+  --body: "Barlow", "Segoe UI", Verdana, system-ui, sans-serif;
+  --head: "Barlow", "Segoe UI", Verdana, system-ui, sans-serif;
+  --r: 8px;
+  --r2: 14px;
+
+  /* Tema claro (padrão) */
+  --bg: #F3F1EC;
+  --ink: #22262B;
+  --ink2: #555B62;
+  --link: #1E6B47;
+  --line: #E0DCD3;
+  --kicker: #1E6B47;
+  --accent: #1E6B47;
+  --accent-ink: #FFFFFF;
+  --card: #FFFFFF;
+  --primer-bg: #ECEAE4;
+  --soon: #555B62;
+  --on: #1E6B47;
+  --status-bg: #E6EFE9;
+  --pin: #22262B;
+  --halo: #F3F1EC;
+  --btn: #1E6B47;
+  --btn-ink: #FFFFFF;
+  --nav: #22262B;
+  --nav-on-bg: #22262B;
+  --nav-on: #FFFFFF;
+  --alerta: #9C4F35;
+  --shadow: 0 1px 2px rgba(34,38,43,.08), 0 8px 24px rgba(34,38,43,.08);
+  --primer-border: 1px dashed #8D8E8A;
 }
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-tema="claro"]) {
-    --ra-fundo: var(--ra-asfalto-900);
-    --ra-superficie: var(--ra-asfalto-800);
-    --ra-superficie-2: var(--ra-asfalto-700);
-    --ra-texto: var(--ra-neblina-50);
-    --ra-texto-suave: var(--ra-tinta-esc-2);
-    --ra-borda: var(--ra-asfalto-700);
-    --ra-borda-forte: var(--ra-asfalto-400);
-    --ra-link: var(--ra-mar-300);
-    --ra-acao: var(--ra-faixa);
-    --ra-acao-texto: var(--ra-tinta);
-    --ra-destaque: var(--ra-placa-300);
-    --ra-alerta: var(--ra-poente-300);
-    --ra-foco: var(--ra-faixa);
-    --ra-sombra-1: 0 1px 2px rgba(0, 0, 0, .4);
-    --ra-sombra-2: 0 8px 24px rgba(0, 0, 0, .5);
+    --bg: #171A1D;
+    --ink: #F1EFEA;
+    --ink2: #B4B9BE;
+    --link: #6CC497;
+    --line: #343A40;
+    --kicker: #6CC497;
+    --accent: #6CC497;
+    --accent-ink: #171A1D;
+    --card: #212529;
+    --primer-bg: #1D2024;
+    --soon: #B4B9BE;
+    --on: #6CC497;
+    --status-bg: #1E2A24;
+    --pin: #F1EFEA;
+    --halo: #171A1D;
+    --btn: #E0B53A;
+    --btn-ink: #171A1D;
+    --nav: #F1EFEA;
+    --nav-on-bg: #F1EFEA;
+    --nav-on: #171A1D;
+    --alerta: #E39074;
+    --shadow: 0 1px 2px rgba(0,0,0,.4), 0 10px 30px rgba(0,0,0,.45);
+    --primer-border: 1px dashed #6B7178;
   }
 }
 
-/* Escolha manual: <html data-tema="escuro"> ou data-tema="claro" */
 :root[data-tema="escuro"] {
-  --ra-fundo: var(--ra-asfalto-900);
-  --ra-superficie: var(--ra-asfalto-800);
-  --ra-superficie-2: var(--ra-asfalto-700);
-  --ra-texto: var(--ra-neblina-50);
-  --ra-texto-suave: var(--ra-tinta-esc-2);
-  --ra-borda: var(--ra-asfalto-700);
-  --ra-borda-forte: var(--ra-asfalto-400);
-  --ra-link: var(--ra-mar-300);
-  --ra-acao: var(--ra-faixa);
-  --ra-acao-texto: var(--ra-tinta);
-  --ra-destaque: var(--ra-placa-300);
-  --ra-alerta: var(--ra-poente-300);
-  --ra-foco: var(--ra-faixa);
-  --ra-sombra-1: 0 1px 2px rgba(0, 0, 0, .4);
-  --ra-sombra-2: 0 8px 24px rgba(0, 0, 0, .5);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  :root { --ra-duracao: 0ms; }
-}
-
-/* Faixa de pista tracejada (divisor de seção): <hr class="ra-faixa"> */
-.ra-faixa {
-  border: 0;
-  height: 4px;
-  background: repeating-linear-gradient(90deg, var(--ra-faixa-cor) 0 24px, transparent 24px 40px);
+  --bg: #171A1D;
+  --ink: #F1EFEA;
+  --ink2: #B4B9BE;
+  --link: #6CC497;
+  --line: #343A40;
+  --kicker: #6CC497;
+  --accent: #6CC497;
+  --accent-ink: #171A1D;
+  --card: #212529;
+  --primer-bg: #1D2024;
+  --soon: #B4B9BE;
+  --on: #6CC497;
+  --status-bg: #1E2A24;
+  --pin: #F1EFEA;
+  --halo: #171A1D;
+  --btn: #E0B53A;
+  --btn-ink: #171A1D;
+  --nav: #F1EFEA;
+  --nav-on-bg: #F1EFEA;
+  --nav-on: #171A1D;
+  --alerta: #E39074;
+  --shadow: 0 1px 2px rgba(0,0,0,.4), 0 10px 30px rgba(0,0,0,.45);
+  --primer-border: 1px dashed #6B7178;
 }

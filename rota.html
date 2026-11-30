@@ -3,34 +3,48 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>O jogo e a rota — Rota Atlântica</title>
-<meta name="description" content="A viagem por fases e a rota Rodoviária de Santos → Terminal Tietê.">
-<link rel="icon" href="assets/marca.svg" type="image/svg+xml">
+<title>Rota Atlântica: Santos → Tietê — Mundo do Adam: Transportes</title>
+<meta name="description" content="A primeira rota: etapas da viagem, modos de jogo e cenários.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mundo do Adam: Transportes">
+<meta property="og:title" content="Rota Atlântica: Santos → Tietê — Mundo do Adam: Transportes">
+<meta property="og:description" content="A primeira rota: etapas da viagem, modos de jogo e cenários.">
+<meta property="og:url" content="https://alanmlira.github.io/simulador-transportes/rota.html">
+<meta property="og:image" content="https://alanmlira.github.io/simulador-transportes/assets/og-capa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="assets/tokens.css">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
-<header class="topo"><div class="topo-in">
-<a class="logo" href="index.html"><picture><source srcset="assets/logo-escuro.svg" media="(prefers-color-scheme: dark)"><img src="assets/logo.svg" alt="Rota Atlântica — início" width="246" height="40"></picture></a>
-<nav aria-label="Principal"><ul class="nav"><li><a href="index.html">Início</a></li><li><a href="rota.html" aria-current="page">O jogo e a rota</a></li><li><a href="onibus.html">Ônibus</a></li><li><a href="como-jogar.html">Como jogar</a></li><li><a href="roadmap.html">Roadmap</a></li><li><a href="creditos.html">Créditos</a></li></ul></nav>
-</div></header>
+<header class="topo">
+<a class="logo" href="index.html"><picture><source srcset="assets/logo-escuro.svg" media="(prefers-color-scheme: dark)"><img src="assets/logo.svg" alt="Mundo do Adam: Transportes — Melhor filho do mundo, by papai. Início"></picture></a>
+<nav aria-label="Principal"><ul class="nav"><li><a href="index.html">Início</a></li><li><a href="rota.html" aria-current="page">Rota Atlântica</a></li><li><a href="onibus.html">Ônibus</a></li><li><a href="como-jogar.html">Como jogar</a></li><li><a href="roadmap.html">Roadmap</a></li><li><a href="creditos.html">Créditos</a></li></ul></nav>
+</header>
 <main id="conteudo">
-<h1>O jogo e a rota</h1>
-<p class="lead">Uma viagem é uma sequência de etapas. Cada uma tem um objetivo no topo da tela.</p>
+<span class="kicker">Primeira rota</span>
+<h1>Rota Atlântica: Santos → Tietê</h1>
+<p class="lead">De ônibus, da Rodoviária de Santos ao Terminal Tietê. A viagem tem etapas, e cada uma mostra o objetivo no topo da tela.</p>
 
-<ol class="percurso">
-<li><strong>Garagem</strong>Saia da baia e siga o pátio até a cancela. Se quiser, desça para fazer a vistoria e a lavagem.</li>
-<li><strong>Rodoviária de Santos</strong>Atraque na plataforma: pare na marca e abra a porta.</li>
-<li><strong>Embarque</strong>Abra o bagageiro e confira o bilhete de cada passageiro: linha, horário, plataforma, destino e poltrona. Aceite ou recuse.</li>
-<li><strong>Estrada</strong>Feche a porta e o bagageiro e siga pela rota real até São Paulo, subindo a serra.</li>
-<li><strong>Terminal Tietê</strong>Pare na marca de chegada e desembarque os passageiros.</li>
+<div class="duas">
+<ol class="etapas">
+<li><b>Garagem</b><span>Saia da baia e siga o pátio até a cancela. Se quiser, desça para fazer a vistoria e a lavagem.</span></li>
+<li><b>Rodoviária de Santos</b><span>Atraque na plataforma: pare na marca e abra a porta.</span></li>
+<li><b>Embarque</b><span>Abra o bagageiro e confira o bilhete de cada passageiro: linha, horário, plataforma, destino e poltrona. Aceite ou recuse.</span></li>
+<li><b>Estrada</b><span>Feche a porta e o bagageiro e siga pela rota real até São Paulo, subindo a serra.</span></li>
+<li><b>Terminal Tietê</b><span>Pare na marca de chegada e desembarque os passageiros.</span></li>
 </ol>
-
 <figure>
-<img src="img/play-boarding-queue.jpg" alt="Ônibus parado na plataforma da rodoviária, com a fila de passageiros ao lado" width="1280" height="720">
+<img class="shot" src="img/play-boarding-queue.jpg" alt="Ônibus parado na plataforma da rodoviária, com a fila de passageiros ao lado" width="1280" height="720" loading="lazy">
 <figcaption>Prévia de desenvolvimento: fila de embarque na plataforma. As pessoas ainda são formas provisórias.</figcaption>
 </figure>
+</div>
 
 <h2>Modos de jogo</h2>
 <div class="tabela"><table>
@@ -46,13 +60,12 @@
 <p>Fim de tarde, noite e chuva. Hoje o cenário muda a luz, o céu e a névoa. Gotas e pista molhada <span class="rotulo plano">Planejado</span>.</p>
 
 <figure>
-<img src="img/trip-0.12km.jpg" alt="Ônibus saindo da área da rodoviária em Santos" width="1280" height="720">
+<img class="shot" src="img/trip-0.12km.jpg" alt="Ônibus saindo da área da rodoviária em Santos" width="1280" height="720" loading="lazy">
 <figcaption>Prévia de desenvolvimento: início da viagem em Santos.</figcaption>
 </figure>
 </main>
-<hr class="ra-faixa">
 <footer class="rodape"><div class="rodape-in">
-<p>Rota Atlântica é um projeto pessoal em desenvolvimento, sem download público. Prévias de desenvolvimento; o visual final vem com a etapa de visual e desempenho.</p>
+<p>Mundo do Adam: Transportes é um projeto pessoal, de pai para filho, em desenvolvimento e sem download público. As imagens são prévias de desenvolvimento; o visual final ainda vai mudar.</p>
 <p>Mapa © colaboradores do OpenStreetMap (ODbL). Detalhes em <a href="creditos.html">Créditos e licenças</a>.</p>
 </div></footer>
 </body>
