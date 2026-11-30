@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Estudo de visual — Mundo do Adam: Transportes</title>
-<meta name="description" content="Seis estilos de gráfico testados na mesma cena, para escolher o visual do jogo.">
+<meta name="description" content="Comparação de seis estilos gráficos do jogo em Santos e na Serra, com resultados de desempenho.">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
@@ -12,7 +12,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Mundo do Adam: Transportes">
 <meta property="og:title" content="Estudo de visual — Mundo do Adam: Transportes">
-<meta property="og:description" content="Seis estilos de gráfico testados na mesma cena, para escolher o visual do jogo.">
+<meta property="og:description" content="Comparação de seis estilos gráficos do jogo em Santos e na Serra, com resultados de desempenho.">
 <meta property="og:url" content="https://alanmlira.github.io/simulador-transportes/visual.html">
 <meta property="og:image" content="https://alanmlira.github.io/simulador-transportes/assets/og-capa.png">
 <meta property="og:image:width" content="1200">
@@ -25,22 +25,72 @@
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 <header class="topo">
 <a class="logo" href="index.html"><picture><source srcset="assets/logo-escuro.svg" media="(prefers-color-scheme: dark)"><img src="assets/logo.svg" alt="Mundo do Adam: Transportes — Melhor filho do mundo, by papai. Início"></picture></a>
-<nav aria-label="Principal"><ul class="nav"><li><a href="index.html">Início</a></li><li><a href="rota.html">Rota Atlântica</a></li><li><a href="onibus.html">Ônibus</a></li><li><a href="como-jogar.html">Como jogar</a></li><li><a href="visual.html">Roadmap</a></li><li><a href="visual.html" aria-current="page">Visual</a></li><li><a href="creditos.html">Créditos</a></li></ul></nav>
+<nav aria-label="Principal"><ul class="nav"><li><a href="index.html">Início</a></li><li><a href="rota.html">Rota Atlântica</a></li><li><a href="onibus.html">Ônibus</a></li><li><a href="como-jogar.html">Como jogar</a></li><li><a href="roadmap.html">Roadmap</a></li><li><a href="visual.html" aria-current="page">Visual</a></li><li><a href="creditos.html">Créditos</a></li></ul></nav>
 </header>
 <main id="conteudo">
 <span class="kicker">Estudo de visual</span>
-<h1>Qual estilo de gráfico?</h1>
-<p class="lead">Seis estilos testados no próprio jogo, na mesma cena: o ônibus na plataforma da Rodoviária de Santos. Clique numa imagem para ver maior.</p>
-<p><span class="rotulo proposto">Prévia de teste</span> Imagens de um primeiro teste, ainda em ajuste. Faltam a Serra, a noite, a chuva e o desempenho medido de cada estilo. O jogo continua realista na física, na escala e na rota; o estilo muda só o desenho.</p>
-<div class="grade" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,26rem),1fr))">
-<figure><a href="img/estudo/v0-A.jpg"><img class="shot" src="img/estudo/v0-A.jpg" alt="Variante 0: Referência (atual), ônibus na plataforma de Santos" loading="lazy" width="1600" height="900"></a><figcaption><strong>0. Referência (atual)</strong><br>O gráfico de hoje, sem nenhum estilo aplicado. Serve de base para comparar.</figcaption></figure>
-<figure><a href="img/estudo/v1-A.jpg"><img class="shot" src="img/estudo/v1-A.jpg" alt="Variante 1: Casco invertido (inverted hull), ônibus na plataforma de Santos" loading="lazy" width="1600" height="900"></a><figcaption><strong>1. Casco invertido (inverted hull)</strong><br>Cada objeto ganha uma segunda “casca” um pouco maior, desenhada por trás, que vira o contorno. Linha uniforme em volta de cada peça.</figcaption></figure>
-<figure><a href="img/estudo/v2-A.jpg"><img class="shot" src="img/estudo/v2-A.jpg" alt="Variante 2: Detecção de bordas (Sobel), ônibus na plataforma de Santos" loading="lazy" width="1600" height="900"></a><figcaption><strong>2. Detecção de bordas (Sobel)</strong><br>O contorno é calculado na imagem final, a partir da profundidade e das superfícies. Pega toda a cena, inclusive os prédios gerados do mapa, sem trabalho por objeto.</figcaption></figure>
-<figure><a href="img/estudo/v3-A.jpg"><img class="shot" src="img/estudo/v3-A.jpg" alt="Variante 3: Contorno pintado na textura (hand-painted), ônibus na plataforma de Santos" loading="lazy" width="1600" height="900"></a><figcaption><strong>3. Contorno pintado na textura (hand-painted)</strong><br>As linhas e detalhes ficam desenhados na própria textura do ônibus e de um prédio. Mais controle artístico, mas exige pintar cada peça.</figcaption></figure>
-<figure><a href="img/estudo/v4-A.jpg"><img class="shot" src="img/estudo/v4-A.jpg" alt="Variante 4: Sombra em faixas (cel-shading), ônibus na plataforma de Santos" loading="lazy" width="1600" height="900"></a><figcaption><strong>4. Sombra em faixas (cel-shading)</strong><br>Luz e sombra em poucos tons, sem degradê. Dá cara de ilustração.</figcaption></figure>
-<figure><a href="img/estudo/v5-A.jpg"><img class="shot" src="img/estudo/v5-A.jpg" alt="Variante 5: Combinação: maquete realista, ônibus na plataforma de Santos" loading="lazy" width="1600" height="900"></a><figcaption><strong>5. Combinação: maquete realista</strong><br>Sugestão do Designer: sombra em 3 faixas suaves e contorno fino da cor do próprio objeto, que some com a distância. Sem traço preto de desenho.</figcaption></figure>
-</div>
-</main>
+<h1>Maquete realista em Santos e na Serra</h1>
+<p class="lead">A variante 5 é a direção visual escolhida para o jogo. As capturas mostram seis variantes testadas na Unity, em quatro condições. Abra uma imagem para ampliar.</p>
+<p>A implementação está prevista para a M8.2, depois do ajuste de escala na M8.1.</p>
+<nav aria-label="Cenas do estudo"><ul class="nav">
+<li><a href="#santos">Santos ao fim da tarde</a></li>
+<li><a href="#serra">Serra ao fim da tarde</a></li>
+<li><a href="#noite">Serra à noite</a></li>
+<li><a href="#chuva">Serra na chuva</a></li>
+</ul></nav>
+<section aria-labelledby="santos"><h2 id="santos">Santos ao fim da tarde</h2>
+
+<div class="grade" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr))">
+<figure><a href="img/estudo/v0-A.jpg"><img class="shot" src="img/estudo/v0-A.jpg" alt="Santos ao fim da tarde, variante 0, Referência" loading="lazy" width="1600" height="900"></a><figcaption><strong>0. Referência</strong><br>Visual da sessão de teste sem os efeitos de estilo.</figcaption></figure>
+<figure><a href="img/estudo/v1-A.jpg"><img class="shot" src="img/estudo/v1-A.jpg" alt="Santos ao fim da tarde, variante 1, Casco invertido" loading="lazy" width="1600" height="900"></a><figcaption><strong>1. Casco invertido</strong><br>Uma segunda casca ao redor de cada objeto desenha o contorno.</figcaption></figure>
+<figure><a href="img/estudo/v2-A.jpg"><img class="shot" src="img/estudo/v2-A.jpg" alt="Santos ao fim da tarde, variante 2, Detecção de bordas (Sobel)" loading="lazy" width="1600" height="900"></a><figcaption><strong>2. Detecção de bordas (Sobel)</strong><br>A profundidade e a orientação das superfícies definem as linhas.</figcaption></figure>
+<figure><a href="img/estudo/v3-A.jpg"><img class="shot" src="img/estudo/v3-A.jpg" alt="Santos ao fim da tarde, variante 3, Contorno na textura" loading="lazy" width="1600" height="900"></a><figcaption><strong>3. Contorno na textura</strong><br>O teste aplicou por script as linhas desenhadas direto na textura.</figcaption></figure>
+<figure><a href="img/estudo/v4-A.jpg"><img class="shot" src="img/estudo/v4-A.jpg" alt="Santos ao fim da tarde, variante 4, Sombra em faixas (cel-shading)" loading="lazy" width="1600" height="900"></a><figcaption><strong>4. Sombra em faixas (cel-shading)</strong><br>Três faixas de iluminação bem marcadas dão volume às formas.</figcaption></figure>
+<figure><a href="img/estudo/v5-A.jpg"><img class="shot" src="img/estudo/v5-A.jpg" alt="Santos ao fim da tarde, variante 5, Maquete realista" loading="lazy" width="1600" height="900"></a><figcaption><strong>5. Maquete realista · escolhida</strong><br>Luz em três faixas suaves e contorno fino que some com a distância.</figcaption></figure>
+</div></section>
+<section aria-labelledby="serra"><h2 id="serra">Serra ao fim da tarde</h2>
+
+<div class="grade" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr))">
+<figure><a href="img/estudo/v0-B.jpg"><img class="shot" src="img/estudo/v0-B.jpg" alt="Serra ao fim da tarde, variante 0, Referência" loading="lazy" width="1600" height="900"></a><figcaption><strong>0. Referência</strong><br>Visual da sessão de teste sem os efeitos de estilo.</figcaption></figure>
+<figure><a href="img/estudo/v1-B.jpg"><img class="shot" src="img/estudo/v1-B.jpg" alt="Serra ao fim da tarde, variante 1, Casco invertido" loading="lazy" width="1600" height="900"></a><figcaption><strong>1. Casco invertido</strong><br>Uma segunda casca ao redor de cada objeto desenha o contorno.</figcaption></figure>
+<figure><a href="img/estudo/v2-B.jpg"><img class="shot" src="img/estudo/v2-B.jpg" alt="Serra ao fim da tarde, variante 2, Detecção de bordas (Sobel)" loading="lazy" width="1600" height="900"></a><figcaption><strong>2. Detecção de bordas (Sobel)</strong><br>A profundidade e a orientação das superfícies definem as linhas.</figcaption></figure>
+<figure><a href="img/estudo/v3-B.jpg"><img class="shot" src="img/estudo/v3-B.jpg" alt="Serra ao fim da tarde, variante 3, Contorno na textura" loading="lazy" width="1600" height="900"></a><figcaption><strong>3. Contorno na textura</strong><br>O teste aplicou por script as linhas desenhadas direto na textura.</figcaption></figure>
+<figure><a href="img/estudo/v4-B.jpg"><img class="shot" src="img/estudo/v4-B.jpg" alt="Serra ao fim da tarde, variante 4, Sombra em faixas (cel-shading)" loading="lazy" width="1600" height="900"></a><figcaption><strong>4. Sombra em faixas (cel-shading)</strong><br>Três faixas de iluminação bem marcadas dão volume às formas.</figcaption></figure>
+<figure><a href="img/estudo/v5-B.jpg"><img class="shot" src="img/estudo/v5-B.jpg" alt="Serra ao fim da tarde, variante 5, Maquete realista" loading="lazy" width="1600" height="900"></a><figcaption><strong>5. Maquete realista · escolhida</strong><br>Luz em três faixas suaves e contorno fino que some com a distância.</figcaption></figure>
+</div></section>
+<section aria-labelledby="noite"><h2 id="noite">Serra à noite</h2>
+<p><strong>Ajuste pendente.</strong> O ônibus na variante 5 fica difícil de ver à noite. A revisão da iluminação está prevista para a M8.6.</p>
+<div class="grade" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr))">
+<figure><a href="img/estudo/v0-B-noite.jpg"><img class="shot" src="img/estudo/v0-B-noite.jpg" alt="Serra à noite, variante 0, Referência" loading="lazy" width="1600" height="900"></a><figcaption><strong>0. Referência</strong><br>Visual da sessão de teste sem os efeitos de estilo.</figcaption></figure>
+<figure><a href="img/estudo/v1-B-noite.jpg"><img class="shot" src="img/estudo/v1-B-noite.jpg" alt="Serra à noite, variante 1, Casco invertido" loading="lazy" width="1600" height="900"></a><figcaption><strong>1. Casco invertido</strong><br>Uma segunda casca ao redor de cada objeto desenha o contorno.</figcaption></figure>
+<figure><a href="img/estudo/v2-B-noite.jpg"><img class="shot" src="img/estudo/v2-B-noite.jpg" alt="Serra à noite, variante 2, Detecção de bordas (Sobel)" loading="lazy" width="1600" height="900"></a><figcaption><strong>2. Detecção de bordas (Sobel)</strong><br>A profundidade e a orientação das superfícies definem as linhas.</figcaption></figure>
+<figure><a href="img/estudo/v3-B-noite.jpg"><img class="shot" src="img/estudo/v3-B-noite.jpg" alt="Serra à noite, variante 3, Contorno na textura" loading="lazy" width="1600" height="900"></a><figcaption><strong>3. Contorno na textura</strong><br>O teste aplicou por script as linhas desenhadas direto na textura.</figcaption></figure>
+<figure><a href="img/estudo/v4-B-noite.jpg"><img class="shot" src="img/estudo/v4-B-noite.jpg" alt="Serra à noite, variante 4, Sombra em faixas (cel-shading)" loading="lazy" width="1600" height="900"></a><figcaption><strong>4. Sombra em faixas (cel-shading)</strong><br>Três faixas de iluminação bem marcadas dão volume às formas.</figcaption></figure>
+<figure><a href="img/estudo/v5-B-noite.jpg"><img class="shot" src="img/estudo/v5-B-noite.jpg" alt="Serra à noite, variante 5, Maquete realista" loading="lazy" width="1600" height="900"></a><figcaption><strong>5. Maquete realista · escolhida</strong><br>Luz em três faixas suaves e contorno fino que some com a distância.</figcaption></figure>
+</div></section>
+<section aria-labelledby="chuva"><h2 id="chuva">Serra na chuva</h2>
+
+<div class="grade" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr))">
+<figure><a href="img/estudo/v0-B-chuva.jpg"><img class="shot" src="img/estudo/v0-B-chuva.jpg" alt="Serra na chuva, variante 0, Referência" loading="lazy" width="1600" height="900"></a><figcaption><strong>0. Referência</strong><br>Visual da sessão de teste sem os efeitos de estilo.</figcaption></figure>
+<figure><a href="img/estudo/v1-B-chuva.jpg"><img class="shot" src="img/estudo/v1-B-chuva.jpg" alt="Serra na chuva, variante 1, Casco invertido" loading="lazy" width="1600" height="900"></a><figcaption><strong>1. Casco invertido</strong><br>Uma segunda casca ao redor de cada objeto desenha o contorno.</figcaption></figure>
+<figure><a href="img/estudo/v2-B-chuva.jpg"><img class="shot" src="img/estudo/v2-B-chuva.jpg" alt="Serra na chuva, variante 2, Detecção de bordas (Sobel)" loading="lazy" width="1600" height="900"></a><figcaption><strong>2. Detecção de bordas (Sobel)</strong><br>A profundidade e a orientação das superfícies definem as linhas.</figcaption></figure>
+<figure><a href="img/estudo/v3-B-chuva.jpg"><img class="shot" src="img/estudo/v3-B-chuva.jpg" alt="Serra na chuva, variante 3, Contorno na textura" loading="lazy" width="1600" height="900"></a><figcaption><strong>3. Contorno na textura</strong><br>O teste aplicou por script as linhas desenhadas direto na textura.</figcaption></figure>
+<figure><a href="img/estudo/v4-B-chuva.jpg"><img class="shot" src="img/estudo/v4-B-chuva.jpg" alt="Serra na chuva, variante 4, Sombra em faixas (cel-shading)" loading="lazy" width="1600" height="900"></a><figcaption><strong>4. Sombra em faixas (cel-shading)</strong><br>Três faixas de iluminação bem marcadas dão volume às formas.</figcaption></figure>
+<figure><a href="img/estudo/v5-B-chuva.jpg"><img class="shot" src="img/estudo/v5-B-chuva.jpg" alt="Serra na chuva, variante 5, Maquete realista" loading="lazy" width="1600" height="900"></a><figcaption><strong>5. Maquete realista · escolhida</strong><br>Luz em três faixas suaves e contorno fino que some com a distância.</figcaption></figure>
+</div></section>
+<section aria-labelledby="desempenho"><h2 id="desempenho">Desempenho no Mac M1</h2>
+<p>Média de quadros por segundo em 1080p, na cena de teste mais pesada da M8.0, em uma versão de desenvolvimento. A referência original da M8.0 foi de 228 fps. O iPad físico ainda precisa ser medido.</p>
+<table><caption>FPS médios por variante</caption><thead><tr><th scope="col">Variante</th><th scope="col">FPS</th></tr></thead><tbody>
+<tr><th scope="row">0. Referência</th><td>223</td></tr>
+<tr><th scope="row">1. Casco invertido</th><td>213</td></tr>
+<tr><th scope="row">2. Detecção de bordas (Sobel)</th><td>205</td></tr>
+<tr><th scope="row">3. Contorno na textura</th><td>212</td></tr>
+<tr><th scope="row">4. Sombra em faixas (cel-shading)</th><td>221</td></tr>
+<tr><th scope="row">5. Maquete realista completa</th><td>144–151</td></tr>
+<tr><th scope="row">5. Com correção de cor e sem SSAO</th><td>211</td></tr>
+</tbody></table>
+<p>O perfil inicial recomendado usa luz em faixas suaves, contorno fino e correção de cor, com o SSAO desligado. O SSAO acrescenta sombras de contato. O estudo também detectou contornos que piscam na grama em movimento.</p>
+</section></main>
 <footer class="rodape"><div class="rodape-in">
 <p>Mundo do Adam: Transportes é um projeto pessoal, de pai para filho, em desenvolvimento e sem download público. As imagens são prévias de desenvolvimento; o visual final ainda vai mudar.</p>
 <p>Mapa © colaboradores do OpenStreetMap (ODbL). Detalhes em <a href="creditos.html">Créditos e licenças</a>.</p>
