@@ -31,7 +31,7 @@
 <span class="kicker">Estudo de visual</span>
 <h1>Maquete realista em Santos e na Serra</h1>
 <p class="lead">A variante 5 é a direção visual escolhida para o jogo. As capturas mostram seis variantes testadas na Unity, em quatro condições. Abra uma imagem para ampliar.</p>
-<p>A implementação está prevista para a M8.2, depois do ajuste de escala na M8.1.</p>
+<p>A direção já entrou no jogo na M8.2, depois do ajuste de escala dos ônibus: luz em três faixas suaves, contorno fino que some com a distância, materiais foscos e cores um pouco menos saturadas. O sol passou a seguir o relógio da viagem, e um perfil leve (M8.3) prepara o iPad e o navegador. As imagens abaixo são do estudo, não do jogo atual.</p>
 <nav aria-label="Cenas do estudo"><ul class="nav">
 <li><a href="#santos">Santos ao fim da tarde</a></li>
 <li><a href="#serra">Serra ao fim da tarde</a></li>
@@ -59,7 +59,7 @@
 <figure><a href="img/estudo/v5-B.jpg"><img class="shot" src="img/estudo/v5-B.jpg" alt="Serra ao fim da tarde, variante 5, Maquete realista" loading="lazy" width="1600" height="900"></a><figcaption><strong>5. Maquete realista · escolhida</strong><br>Luz em três faixas suaves e contorno fino que some com a distância.</figcaption></figure>
 </div></section>
 <section aria-labelledby="noite"><h2 id="noite">Serra à noite</h2>
-<p><strong>Ajuste pendente.</strong> O ônibus na variante 5 fica difícil de ver à noite. A revisão da iluminação está prevista para a M8.6.</p>
+<p><strong>Ajuste em desenvolvimento.</strong> O ônibus na variante 5 ficava difícil de ver à noite. A luz de noite (M8.6) está em teste, com luz mínima, lanternas e luz de plataforma, mas ainda não está na versão principal e o contraste ainda precisa melhorar.</p>
 <div class="grade" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr))">
 <figure><a href="img/estudo/v0-B-noite.jpg"><img class="shot" src="img/estudo/v0-B-noite.jpg" alt="Serra à noite, variante 0, Referência" loading="lazy" width="1600" height="900"></a><figcaption><strong>0. Referência</strong><br>Visual da sessão de teste sem os efeitos de estilo.</figcaption></figure>
 <figure><a href="img/estudo/v1-B-noite.jpg"><img class="shot" src="img/estudo/v1-B-noite.jpg" alt="Serra à noite, variante 1, Casco invertido" loading="lazy" width="1600" height="900"></a><figcaption><strong>1. Casco invertido</strong><br>Uma segunda casca ao redor de cada objeto desenha o contorno.</figcaption></figure>
@@ -69,6 +69,7 @@
 <figure><a href="img/estudo/v5-B-noite.jpg"><img class="shot" src="img/estudo/v5-B-noite.jpg" alt="Serra à noite, variante 5, Maquete realista" loading="lazy" width="1600" height="900"></a><figcaption><strong>5. Maquete realista · escolhida</strong><br>Luz em três faixas suaves e contorno fino que some com a distância.</figcaption></figure>
 </div></section>
 <section aria-labelledby="chuva"><h2 id="chuva">Serra na chuva</h2>
+<p>Gotas e vidro molhado estão em desenvolvimento (M8.6).</p>
 
 <div class="grade" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr))">
 <figure><a href="img/estudo/v0-B-chuva.jpg"><img class="shot" src="img/estudo/v0-B-chuva.jpg" alt="Serra na chuva, variante 0, Referência" loading="lazy" width="1600" height="900"></a><figcaption><strong>0. Referência</strong><br>Visual da sessão de teste sem os efeitos de estilo.</figcaption></figure>
@@ -89,7 +90,7 @@
 <tr><th scope="row">5. Maquete realista completa</th><td>144–151</td></tr>
 <tr><th scope="row">5. Com correção de cor e sem SSAO</th><td>211</td></tr>
 </tbody></table>
-<p>O perfil inicial recomendado usa luz em faixas suaves, contorno fino e correção de cor, com o SSAO desligado. O SSAO acrescenta sombras de contato. O estudo também detectou contornos que piscam na grama em movimento.</p>
+<p>O perfil inicial recomendado usa luz em faixas suaves, contorno fino e correção de cor, com o SSAO desligado. O SSAO acrescenta sombras de contato. O estudo também detectou contornos que piscam na grama em movimento; uma máscara de chão para reduzir isso está em desenvolvimento (M8.4). No jogo, o limite é de 1% de pixels estourados de brilho, e as sete câmeras de prova da M8.2 ficaram em 0%.</p>
 </section></main>
 <footer class="rodape"><div class="rodape-in">
 <p>Mundo do Adam: Transportes é um projeto pessoal, de pai para filho, em desenvolvimento e sem download público. As imagens são prévias de desenvolvimento; o visual final ainda vai mudar.</p>
