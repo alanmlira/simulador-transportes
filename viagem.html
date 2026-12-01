@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A viagem — Mundo do Adam: Transportes</title>
+<meta name="description" content="Da garagem ao Terminal Tietê: conferir bilhetes, guardar a mala, embarcar, partir, dirigir e desembarcar.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mundo do Adam: Transportes">
+<meta property="og:title" content="A viagem — Mundo do Adam: Transportes">
+<meta property="og:description" content="Da garagem ao Terminal Tietê: conferir bilhetes, guardar a mala, embarcar, partir, dirigir e desembarcar.">
+<meta property="og:url" content="https://alanmlira.github.io/simulador-transportes/viagem.html">
+<meta property="og:image" content="https://alanmlira.github.io/simulador-transportes/assets/og-capa.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+<a class="logo" href="index.html"><picture><source srcset="assets/logo-escuro.svg" media="(prefers-color-scheme: dark)"><img src="assets/logo.svg" alt="Mundo do Adam: Transportes — Melhor filho do mundo, by papai. Início"></picture></a>
+<nav aria-label="Principal"><ul class="nav"><li><a href="index.html">Início</a></li><li><a href="rota.html">Rota Atlântica</a></li><li><a href="onibus.html">Ônibus</a></li><li><a href="como-jogar.html">Como jogar</a></li><li><a href="viagem.html" aria-current="page">A viagem</a></li><li><a href="roadmap.html">Roadmap</a></li><li><a href="visual.html">Visual</a></li><li><a href="creditos.html">Créditos</a></li></ul></nav>
+</header>
+<main id="conteudo">
+<span class="kicker">Jogabilidade</span>
+<h1>A viagem</h1>
+<p class="lead">Uma viagem completa tem seis etapas, da garagem ao desembarque no Terminal Tietê. Cada etapa tem um objetivo no topo da tela, e o jogo só avança quando você cumpre a regra dela.</p>
+
+<nav aria-label="Etapas da viagem"><ol class="nav">
+<li><a href="#garagem">Garagem</a></li>
+<li><a href="#atracar">Atracar</a></li>
+<li><a href="#embarque">Embarque</a></li>
+<li><a href="#partida">Partida</a></li>
+<li><a href="#estrada">Estrada</a></li>
+<li><a href="#chegada">Chegada</a></li>
+</ol></nav>
+
+<p>Os botões estão em <a href="como-jogar.html#controles">Como jogar</a>. Aqui está o que acontece em cada etapa e por quê. As imagens novas do jogo ainda estão sendo geradas e entram numa próxima atualização.</p>
+
+<h2 id="garagem">1. Garagem <span class="rotulo plano">Opcional</span></h2>
+<ul>
+<li>A viagem completa começa na baia da garagem. Siga o pátio até a cancela: ela abre sozinha quando você chega perto, e <kbd>L</kbd> ou R1 abre antes.</li>
+<li>A vistoria (oficina) e a lavagem (túnel) são opcionais. Para fazê-las, pare, abra a porta (<kbd>O</kbd>) e desça (<kbd>F</kbd>). A pé, entre no círculo amarelo, aperte <kbd>T</kbd> ou L1 e fique dentro dele por 3 segundos.</li>
+<li>Volte ao ônibus com <kbd>F</kbd>, perto da porta. Na garagem, a porta fecha sozinha quando você sobe.</li>
+<li>A pé, você só se afasta do ônibus até 82 m na garagem e 30 m fora dela.</li>
+</ul>
+
+<h2 id="atracar">2. Atracar na plataforma</h2>
+<ul>
+<li>A 150 m da rodoviária, o objetivo passa a ser <strong>ATRACAR NA PLATAFORMA</strong>.</li>
+<li>Pare a até 10 m da marca da plataforma e abra a porta. Só então o embarque começa.</li>
+<li>A porta e o bagageiro só abrem com o ônibus parado ou quase.</li>
+</ul>
+
+<h2 id="embarque">3. Embarque</h2>
+<p>Cada passageiro passa por três passos, um de cada vez.</p>
+<h3>Conferir a passagem</h3>
+<ul>
+<li>Com a porta aberta, o passageiro da vez mostra o bilhete. Aceite com <kbd>V</kbd> ou recuse com <kbd>X</kbd>.</li>
+<li>O bilhete é válido se a linha, o horário, a plataforma e o destino forem os do seu ônibus e se a poltrona existir e estiver livre.</li>
+<li>Aceitar um bilhete inválido ou recusar um válido conta como erro.</li>
+<li>Você também pode conferir a pé, mas tem de estar perto da porta e a até 10 m da marca.</li>
+</ul>
+<h3>Guardar a mala</h3>
+<ul>
+<li>Abra o bagageiro (<kbd>B</kbd>). Sem ele aberto, a mala não é guardada e o passageiro com mala não embarca.</li>
+<li>Depois do aceite, o carregador guarda a mala sozinho em cerca de 2 segundos. Para adiantar, aperte <kbd>G</kbd>.</li>
+<li>Passageiro sem mala vai direto para o último passo.</li>
+</ul>
+<h3>Embarcar</h3>
+<ul>
+<li>Guardada a mala, o passageiro embarca sozinho em cerca de 1 segundo. Para adiantar, aperte <kbd>Enter</kbd>.</li>
+<li>Quando todos forem atendidos, aparece <strong>EMBARQUE CONCLUÍDO</strong>.</li>
+</ul>
+
+<h2 id="partida">4. Partida</h2>
+<ul>
+<li>Feche a porta e o bagageiro. Sem os dois fechados, a partida não é liberada.</li>
+<li>Com tudo fechado, comece a andar. O jogo registra então o atraso em relação ao horário da linha.</li>
+</ul>
+
+<h2 id="estrada">5. Dirigir pela rota</h2>
+<ul>
+<li>O objetivo <strong>EM VIAGEM</strong> mostra a próxima parada e a distância até ela.</li>
+<li>A rota tem cerca de 70 km e sobe a serra. Hoje a linha vai direto de Santos ao Tietê, sem paradas no meio.</li>
+<li>Há tráfego na pista, e o jogo conta as batidas.</li>
+<li>A sinalização de trânsito ao longo da rota (placas de velocidade, PARE e Dê a Preferência, e faixas) <span class="rotulo proposto">Em desenvolvimento</span>.</li>
+</ul>
+
+<h2 id="chegada">6. Chegada e desembarque</h2>
+<ul>
+<li>Pare a até 10 m da marca <strong>CHEGADA</strong> do Terminal Tietê.</li>
+<li>Abra a porta. Se alguém tiver mala, abra também o bagageiro. Desembarque os passageiros com <kbd>H</kbd>: saem todos os que têm o Tietê como destino.</li>
+<li>Se passar mais de 50 m da marca, volte até ela para desembarcar.</li>
+<li>Ainda não há tela de fim de viagem com resultado <span class="rotulo plano">Planejado</span>. Para jogar de novo, abra o menu e escolha <strong>VOLTAR AO INÍCIO</strong>.</li>
+</ul>
+
+<h2>O que ainda não existe</h2>
+<ul>
+<li>Entrar no ônibus, andar no corredor, subir a escada do Double Decker e sentar <span class="rotulo plano">Planejado</span></li>
+<li>Tela de resultado ao fim da viagem <span class="rotulo plano">Planejado</span></li>
+</ul>
+</main>
+<footer class="rodape"><div class="rodape-in">
+<p>Mundo do Adam: Transportes é um projeto pessoal, de pai para filho, em desenvolvimento e sem download público. As imagens são prévias de desenvolvimento; o visual final ainda vai mudar.</p>
+<p>Mapa © colaboradores do OpenStreetMap (ODbL). Detalhes em <a href="creditos.html">Créditos e licenças</a>.</p>
+</div></footer>
+</body>
+</html>
